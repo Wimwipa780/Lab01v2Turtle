@@ -3,7 +3,7 @@ public class Main {
     public static void main(String[] args) {
         Turtle tao = new Turtle();
 
-        // Snowflake 1
+
         tao.penColor("blue");
         tao.width(3);
 
@@ -25,14 +25,14 @@ public class Main {
             tao.right(60);
         }
 
-        // Move to snowflake 2
+
         tao.up();
         tao.right(90);
         tao.forward(150);
         tao.left(90);
         tao.down();
 
-        // Snowflake 2
+
         tao.penColor("cyan");
         tao.width(2);
 
@@ -54,14 +54,14 @@ public class Main {
             tao.right(60);
         }
 
-        // Move to snowflake 3
+
         tao.up();
         tao.right(90);
         tao.forward(150);
         tao.left(90);
         tao.down();
 
-        // Snowflake 3
+
         tao.penColor("magenta");
         tao.width(2);
 
